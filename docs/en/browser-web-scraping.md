@@ -14,3 +14,4 @@
 - [A9T9/RPA](https://github.com/A9T9/RPA) ![](https://shvyac.github.io/b/A9T9/RPA.svg) - Browser and desktop automation with MCP server.
 - [vmoranv/jshookmcp](https://github.com/vmoranv/jshookmcp) ![](https://shvyac.github.io/b/vmoranv/jshookmcp.svg) - Reverse-engineering workspace with 735 tools.
 - [opentabs-dev/opentabs](https://github.com/opentabs-dev/opentabs) ![](https://shvyac.github.io/b/opentabs-dev/opentabs.svg) - Call web app APIs instead of clicking buttons.
+- [vostride/vostride](https://github.com/vostride/vostride) ![](https://shvyac.github.io/b/vostride/vostride.svg) - Natural-language web, Android and iOS QA with persistent memidex memory, validated self-improvement, and a local MCP server for tests and evidence. [Website](https://vostride.com).

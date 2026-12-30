@@ -14,3 +14,4 @@
 - [A9T9/RPA](https://github.com/A9T9/RPA) ![](https://shvyac.github.io/b/A9T9/RPA.svg) - MCP サーバー付きのブラウザ/デスクトップ自動化。
 - [vmoranv/jshookmcp](https://github.com/vmoranv/jshookmcp) ![](https://shvyac.github.io/b/vmoranv/jshookmcp.svg) - 735 ツールを備えたリバースエンジニアリング用ワークスペース。
 - [opentabs-dev/opentabs](https://github.com/opentabs-dev/opentabs) ![](https://shvyac.github.io/b/opentabs-dev/opentabs.svg) - ボタンをクリックする代わりに Web アプリの API を呼び出す。
+- [vostride/vostride](https://github.com/vostride/vostride) ![](https://shvyac.github.io/b/vostride/vostride.svg) - memidex の永続メモリと検証付き自己改善を備え、Web・Android・iOS を自然言語でテスト。ローカル MCP サーバーでテストと実行証拠を扱う。 [公式サイト](https://vostride.com).
